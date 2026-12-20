@@ -1,0 +1,8 @@
+.env
+.env.*
+*.key
+out/
+cache/
+broadcast/
+*.wav
+*.mp3
